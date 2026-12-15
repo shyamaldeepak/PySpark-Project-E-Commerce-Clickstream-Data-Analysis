@@ -1,5 +1,16 @@
 # PySpark E-Commerce Clickstream Streaming Project
 
+## Portfolio overview
+
+A learning-oriented, file-based Spark Structured Streaming demonstration using synthetic e-commerce events. It illustrates incremental ingestion, event processing and business KPI aggregation; it is not a production streaming deployment.
+
+```mermaid
+flowchart LR
+ A[Synthetic events] --> B[JSON landing files] --> C[PySpark streaming] --> D[Business metrics]
+ C --> E[Checkpoints]
+```
+
+
 This project is a very simple real-time style PySpark project for beginners.
 
 It pretends to be a small online shop.
