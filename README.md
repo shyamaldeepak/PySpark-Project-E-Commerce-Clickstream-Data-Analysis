@@ -212,9 +212,9 @@ Here is what each metric means in simple words:
 - events per minute: how busy the shop is
 - unique active users per minute: how many different people were active
 - total revenue: how much money purchases made
-- cart-to-purchase rate: how often people who add items also buy them
+- cart-to-purchase rate: purchase events divided by cart-add events. For example, 3 purchases and 2 cart additions give 1.5. The calculation does not match events by shopper, so the ratio can exceed 1. With no cart additions, it returns 0.
 - top pages: which pages people visit most
-- session conversion rate: how many sessions ended in a purchase
+- session conversion rate: estimated share of distinct sessions containing at least one purchase. The purchase can occur anywhere in the session.
 
 These are useful because they tell you if the shop is healthy.
 
